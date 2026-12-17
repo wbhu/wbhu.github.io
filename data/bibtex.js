@@ -2,6 +2,12 @@
 // Keys MUST match data-paper-id on each .cite-btn.
 window.PAPER_BIBTEX = {
     // ============ 2026 ============
+    "jit-world": `@article{zhao2026jitworld,
+  title={Just-in-Time Worlds: An Agentic World Model That Grows Where You Go},
+  author={Zhao, Canyu and Xiang, Xunzhi and Yu, Zhu and Hu, Wenbo and Liu, Kunhao and Chen, Hao and Liu, Mingyu and Wang, Weijie and Geng, Hua and Shi, Duochao and Li, Liyang and Shan, Ying and Shen, Chunhua},
+  journal={arXiv preprint arXiv:2612.22951},
+  year={2026}
+}`,
     "worldrender": `@misc{luo2026worldrender,
   title={{WorldRender}: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling},
   author={Luo, Chaofan and Yang, Zihao and Yu, Wangbo and Hu, Wenbo and Li, Xiao-Lei and Wang, Yiran and Zhong, Zhihang and Zhang, Shaofeng and Shan, Ying and Zhang, Yanyong},
